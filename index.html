@@ -89,6 +89,7 @@ h1 span{display:block}
 .cast li{padding:24px 0 25px;border-bottom:1px solid var(--line)}
 .cast li:first-child{border-top:1px solid var(--line)}
 .cast h3{font:400 clamp(29px,3.6vw,49px)/1.1 var(--display);letter-spacing:-.035em;color:var(--gold)}
+.character-link{display:inline-flex;align-items:center;gap:13px;transition:color .25s}.character-link span{font:400 .65em/1 var(--sans);transition:transform .25s}.character-link:hover{color:var(--cream)}.character-link:hover span{transform:translateX(4px)}
 .cast p{color:var(--muted);line-height:1.6;font-size:15px;margin-top:9px;max-width:390px}
 .closing{padding:clamp(48px,7vw,90px) 0;background:#12080a;border-top:1px solid var(--line)}
 .closing-inner{display:flex;align-items:center;justify-content:space-between;gap:32px}
@@ -228,7 +229,7 @@ footer{border-top:1px solid var(--line);background:#12080a}
         <ul class="cast">
           <li><h3>Roberto</h3><p>Always one unexpected idea away from trouble.</p></li>
           <li><h3>Monica</h3><p>Elegance, affection and an unmistakable sense of humor.</p></li>
-          <li><h3>Conte Tartufo</h3><p>The only true aristocrat in the house.</p></li>
+          <li><h3><a class="character-link" href="tartufo/">Conte Tartufo <span aria-hidden="true">→</span></a></h3><p>The only true aristocrat in the house.</p></li>
         </ul>
       </div>
     </div>
