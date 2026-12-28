@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#210c10">
+<meta name="description" content="Moretti Family — More Than They Intended. An original animated series by LTV Media PRO.">
+<meta property="og:title" content="Moretti Family">
+<meta property="og:description" content="More Than They Intended. An original animated series by LTV Media PRO.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://family.morettituares.com/assets/family-portrait.webp">
+<title>MORETTI FAMILY — More Than They Intended</title>
+<link rel="icon" type="image/webp" href="assets/family-portrait.webp">
+<style>
+:root { color-scheme:dark; --ink:#f8eee1; --muted:#cfb7a4; --gold:#e3b878; --wine:#210c10; --deep:#13090b; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--deep); color:var(--ink); font-family:Georgia,"Times New Roman",serif; }
+a { color:inherit; text-decoration:none; }
+a:focus-visible { outline:2px solid var(--gold); outline-offset:5px; }
+header { display:flex; justify-content:space-between; align-items:center; padding:24px clamp(20px,5vw,80px); border-bottom:1px solid #d6ad7926; background:#190b0e; }
+.brand { color:var(--gold); font-size:clamp(15px,2.1vw,22px); font-weight:normal; letter-spacing:.18em; }
+.studio { font: 11px/1.4 Arial,sans-serif; letter-spacing:.13em; color:var(--muted); text-transform:uppercase; text-align:right; }
+main { max-width:1510px; margin:auto; }
+.hero { display:grid; grid-template-columns: 1.02fr .98fr; min-height:min(720px,80vh); align-items:center; background:radial-gradient(ellipse at 10% 50%,#3d111b 0, #1a0a0d 55%,#180c0e 100%); }
+.hero-copy { padding:clamp(36px,7vw,105px); }
+.kicker { color:var(--gold); text-transform:uppercase; font: 11px/1.4 Arial,sans-serif; letter-spacing:.22em; margin:0 0 24px; }
+h1 { font-size:clamp(48px,6.1vw,99px); font-weight:400; line-height:.98; margin:0 0 20px; letter-spacing:-.045em; }
+h1 em { display:block; color:var(--gold); font-weight:400; }
+.intro { color:var(--muted); font:16px/1.7 Arial,sans-serif; max-width:380px; margin:0 0 32px; }
+.cta { display:inline-flex; align-items:center; gap:14px; background:var(--gold); color:#260e13; font:600 13px/1.2 Arial,sans-serif; letter-spacing:.04em; padding:16px 22px; border-radius:3px; transition:background .2s,transform .2s; }
+.cta:hover { background:#ffdda5; transform:translateY(-2px); }
+.hero-image { display:block; width:100%; height:100%; object-fit:cover; min-height:0; max-height:790px; }
+.family { display:grid; grid-template-columns:1fr 1fr; gap:clamp(26px,5vw,80px); align-items:center; padding:clamp(38px,6vw,95px); border-top:1px solid #d6ad7926; }
+.family img { width:100%; display:block; aspect-ratio:1; object-fit:cover; }
+h2 { font-size:clamp(34px,4.6vw,58px); font-weight:400; line-height:1.05; margin:0 0 25px; }
+.cast { list-style:none; padding:0; margin:0; }
+.cast li { border-top:1px solid #d6ad7933; display:grid; grid-template-columns:1fr; gap:5px; padding:16px 0; }
+.cast strong { font-size:22px; font-weight:400; color:var(--gold); }
+.cast span { color:var(--muted); font:14px/1.5 Arial,sans-serif; }
+footer { border-top:1px solid #d6ad7933; padding:26px clamp(20px,5vw,80px); text-align:center; color:var(--muted); font:12px/1.8 Arial,sans-serif; }
+footer a { color:var(--gold); }
+@media(max-width:740px){
+ header { padding:20px; gap:10px; }
+ .brand { font-size:15px; letter-spacing:.12em; }
+ .studio { font-size:10px; max-width:116px; }
+ .hero { grid-template-columns:1fr; }
+ .hero-copy { padding:38px 26px 36px; order:2; }
+ .hero-image { order:1; height:auto; aspect-ratio:1; object-position:center; }
+ h1 { font-size:clamp(49px,12.1vw,72px); }
+ .family { grid-template-columns:1fr; padding:36px 26px; gap:30px; }
+ .intro { font-size:15px; }
+}
+@media(prefers-reduced-motion:reduce){ html{scroll-behavior:auto;} .cta{transition:none;} }
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="./" aria-label="Moretti Family home">MORETTI FAMILY</a>
+  <a class="studio" href="https://www.instagram.com/ltvmediapro/" rel="noopener" target="_blank">An original series by<br>LTV Media PRO</a>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <p class="kicker">Original animated series</p>
+    <h1>More Than <em>They Intended.</em></h1>
+    <p class="intro">Love, laughter and a little chaos. Meet the Morettis — and their very particular cat.</p>
+    <a class="cta" href="https://www.instagram.com/morettifamilyofficial/" target="_blank" rel="noopener">Follow the family on Instagram <span aria-hidden="true">↗</span></a>
+  </div>
+  <img class="hero-image" src="assets/family-portrait.webp" width="1100" height="1100" alt="Monica and Roberto laughing together with Conte Tartufo in the foreground" fetchpriority="high">
+</section>
+<section class="family" aria-labelledby="cast-title">
+  <img src="assets/meet-the-morettis.webp" width="1536" height="1536" loading="lazy" alt="Roberto and Monica exchange playful glances while Tartufo looks unimpressed">
+  <div>
+    <h2 id="cast-title">Meet the Morettis</h2>
+    <ul class="cast">
+      <li><strong>Roberto</strong><span>Always one unexpected idea away from trouble.</span></li>
+      <li><strong>Monica</strong><span>Elegance, affection and an unmistakable sense of humor.</span></li>
+      <li><strong>Conte Tartufo</strong><span>The only true aristocrat in the house.</span></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer>Created by <a href="https://www.instagram.com/ltvmediapro/" target="_blank" rel="noopener">LTV Media PRO</a> · © 2026 Moretti Family</footer>
+</body>
+</html>
