@@ -61,7 +61,7 @@ h1 span{display:block}
 .films .label{color:#8b513c}
 .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:35px}
 .section-head .label{margin-bottom:13px}
-.films-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr);gap:24px;align-items:stretch}
+.films-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:24px;align-items:stretch}
 .featured-film{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center;gap:clamp(22px,3vw,44px);border-top:1px solid #9d765c70;border-bottom:1px solid #9d765c70;padding-block:24px}
 .film-poster{position:relative;display:block;overflow:hidden;box-shadow:0 12px 30px #4a2d2019;background:#381015}
 .film-poster img{aspect-ratio:850 / 1062;object-fit:contain;transition:transform .5s}
@@ -72,14 +72,15 @@ h1 span{display:block}
 .film-info p:not(.label){font-size:16px;line-height:1.65;color:#634c45;margin-block:18px 22px}
 .film-info .text-link{color:#4d1d25;border-color:#9d765cad}
 .film-info .text-link:hover{color:#9e492f}
-.upcoming{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;min-height:100%;padding:clamp(30px,4vw,60px);overflow:hidden;background:radial-gradient(ellipse at 68% 5%,#76222e 0%,#391018 47%,#20090d 100%);color:var(--cream)}
-.upcoming::before,.upcoming::after{content:"";position:absolute;pointer-events:none;inset:12px;border:1px solid var(--line);z-index:-1}
-.upcoming::after{inset:17px;border-color:#d9b57f18}
-.upcoming .label{color:var(--gold)}
-.upcoming h3{font:400 clamp(36px,4.4vw,68px)/.98 var(--display);letter-spacing:-.055em;margin:27px 0 18px}
-.upcoming h3 em{display:block;font-family:var(--italic);font-weight:400;color:var(--gold);font-size:1.1em}
-.upcoming .date{font-size:14px;color:var(--muted);margin-bottom:18px}
-.upcoming .text-link{align-self:flex-start}
+.premiere{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;min-height:100%;padding:clamp(30px,4vw,60px);overflow:hidden;background:radial-gradient(ellipse at 68% 5%,#76222e 0%,#391018 47%,#20090d 100%);color:var(--cream)}
+.premiere::before,.premiere::after{content:"";position:absolute;pointer-events:none;inset:12px;border:1px solid var(--line);z-index:-1}
+.premiere::after{inset:17px;border-color:#d9b57f18}
+.premiere .label{color:var(--gold)}
+.premiere h3{font:400 clamp(36px,4.4vw,68px)/.98 var(--display);letter-spacing:-.055em;margin:27px 0 18px}
+.premiere h3 em{display:block;font-family:var(--italic);font-weight:400;color:var(--gold);font-size:1.1em}
+.premiere .date{font-size:14px;color:var(--muted);margin-bottom:18px}
+.premiere .premiere-desc{max-width:370px;font-size:16px;line-height:1.65;color:var(--muted);margin-bottom:18px}
+.premiere .text-link{align-self:flex-start}
 .family{background:radial-gradient(ellipse at 25% 50%,#351016 0%,#1e0b10 58%,#16090c 100%);padding-block:clamp(62px,8vw,118px)}
 .family .section-head{border-bottom:1px solid var(--line);padding-bottom:30px;margin-bottom:40px}
 .family-grid{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,.87fr);align-items:center;gap:clamp(30px,6vw,86px)}
@@ -139,8 +140,8 @@ footer{border-top:1px solid var(--line);background:#12080a}
  .film-info p:not(.label){font-size:14px;margin-block:12px 13px;line-height:1.5}
  .film-info .label{font-size:10px;letter-spacing:.1em}
  .film-poster::after{width:40px;height:40px;bottom:8px;right:8px;font-size:14px}
- .upcoming{min-height:290px;padding:31px}
- .upcoming h3{font-size:clamp(42px,10vw,60px)}
+ .premiere{min-height:290px;padding:31px}
+ .premiere h3{font-size:clamp(42px,10vw,60px)}
  .family .section-head{padding-bottom:20px;margin-bottom:24px}
  .family-grid{grid-template-columns:minmax(0,1fr);gap:26px}
  .family-photo{padding:6px}
@@ -199,22 +200,23 @@ footer{border-top:1px solid var(--line);background:#12080a}
         </div>
       </div>
       <div class="films-grid">
+        <article class="premiere">
+          <p class="label">Latest film</p>
+          <h3>Silent Night… <em>Almost</em></h3>
+          <p class="date">December 31, 2026 · New Year's Eve</p>
+          <p class="premiere-desc">We planned a quiet New Year's Eve. Conte Tartufo had other plans.</p>
+          <a class="text-link" href="https://www.instagram.com/reel/DhoFFFxPl1R/" target="_blank" rel="noopener noreferrer">Watch on Instagram <span aria-hidden="true">&#8599;</span></a>
+        </article>
         <article class="featured-film">
           <a class="film-poster" href="https://www.instagram.com/reel/DhR1JBaPjtk/" target="_blank" rel="noopener noreferrer" aria-label="Watch the kitchen dance on Instagram">
-            <img src="assets/kitchen-dance.webp" width="850" height="1062" loading="lazy" alt="Moretti Family thank-you poster celebrating 500,000 views of the kitchen dance">
+            <img src="assets/kitchen-dance.webp" width="850" height="1062" loading="lazy" alt="Moretti Family historic thank-you poster celebrating 500,000 views of the kitchen dance">
           </a>
           <div class="film-info">
-            <p class="label">500,000+ views</p>
+            <p class="label">800,000+ views</p>
             <h3 class="film-title">The kitchen dance</h3>
             <p>One spontaneous dance. A moment that became unforgettable.</p>
             <a class="text-link" href="https://www.instagram.com/reel/DhR1JBaPjtk/" target="_blank" rel="noopener noreferrer">Watch on Instagram <span aria-hidden="true">&#8599;</span></a>
           </div>
-        </article>
-        <article class="upcoming">
-          <p class="label">Coming next</p>
-          <h3>Silent Night… <em>Almost</em></h3>
-          <p class="date">December 31, 2026 · New Year's Eve</p>
-          <a class="text-link" href="https://www.instagram.com/morettifamilyofficial/" target="_blank" rel="noopener noreferrer">Follow for the premiere <span aria-hidden="true">&#8599;</span></a>
         </article>
       </div>
     </div>
